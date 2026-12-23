@@ -1,0 +1,128 @@
+{
+  "model_sha256": "5690bf7a7ec69fcb88d94db1944eddf5ca116174a68cf499c9926657fcbbcecd",
+  "dataset": "data/stem_learning/training.sqlite3",
+  "counts": {
+    "total": 874,
+    "after_scene_checks": 815,
+    "extended": 398,
+    "projection_passed": 428,
+    "static_passed": 428,
+    "static_passed_extended": 203
+  },
+  "original_stages": {
+    "stem": 580,
+    "group": 294
+  },
+  "rejected": {
+    "multiple_fruits": 21,
+    "depth_layers": 23,
+    "projection": 387,
+    "depth_discontinuity": 11,
+    "multiple_stems": 4
+  },
+  "protocol": "Test only. Remove the closest 60% of stem pixels by distance to the fruit silhouette from RGB, depth and all mask planes. Keep original camera, request, time, measured fruit anchor and TF. Replace cut supervision with an eligible single-frame short-segment failure and run FallbackDiagnostic.estimate. Apply _qualified_model_stem and verify_stem_identity using a full-image region, same-frame anchor, 50 mm association and 80 mm cut distance. No independent reservation, neighbours outside crop, live time, motion, collision or ROS checks. Reference is the original geometric fit.",
+  "extended": {
+    "network": {
+      "n": 398,
+      "mean_mm": 2.4225814324992663,
+      "p90_mm": 4.247425146934137,
+      "max_mm": 8.837279546555562,
+      "over_10": 0
+    },
+    "corrected": {
+      "n": 398,
+      "mean_mm": 1.8445529693689955,
+      "p90_mm": 3.3938037691304785,
+      "max_mm": 7.999234546261164,
+      "over_10": 0
+    }
+  },
+  "static_passed": {
+    "network": {
+      "n": 428,
+      "mean_mm": 3.3115024149323222,
+      "p90_mm": 5.206331116892303,
+      "max_mm": 12.33457919078994,
+      "over_10": 3
+    },
+    "corrected": {
+      "n": 428,
+      "mean_mm": 2.9831496343835493,
+      "p90_mm": 4.9916007503653725,
+      "max_mm": 12.33457919078994,
+      "over_10": 3
+    }
+  },
+  "static_passed_extended": {
+    "network": {
+      "n": 203,
+      "mean_mm": 3.0286335539535956,
+      "p90_mm": 4.532123478365672,
+      "max_mm": 7.479146299757114,
+      "over_10": 0
+    },
+    "corrected": {
+      "n": 203,
+      "mean_mm": 2.3363429624517504,
+      "p90_mm": 3.6148306019166374,
+      "max_mm": 7.274050019388244,
+      "over_10": 0
+    }
+  },
+  "extended_by_exposure": {
+    "1": {
+      "network": {
+        "n": 93,
+        "mean_mm": 3.1037223793317854,
+        "p90_mm": 4.525589926565467,
+        "max_mm": 5.627612392584458,
+        "over_10": 0
+      },
+      "corrected": {
+        "n": 93,
+        "mean_mm": 2.3811239327926166,
+        "p90_mm": 3.608704890455318,
+        "max_mm": 5.225360463251374,
+        "over_10": 0
+      },
+      "improved": 90,
+      "worsened": 3
+    },
+    "2": {
+      "network": {
+        "n": 54,
+        "mean_mm": 2.804251613637558,
+        "p90_mm": 4.163792731295726,
+        "max_mm": 7.479146299757114,
+        "over_10": 0
+      },
+      "corrected": {
+        "n": 54,
+        "mean_mm": 2.2250346400513994,
+        "p90_mm": 3.3006428309145086,
+        "max_mm": 7.274050019388244,
+        "over_10": 0
+      },
+      "improved": 51,
+      "worsened": 3
+    },
+    "all": {
+      "network": {
+        "n": 147,
+        "mean_mm": 2.9937127103012524,
+        "p90_mm": 4.410022581599331,
+        "max_mm": 7.479146299757114,
+        "over_10": 0
+      },
+      "corrected": {
+        "n": 147,
+        "mean_mm": 2.3237850089284957,
+        "p90_mm": 3.518257071744033,
+        "max_mm": 7.274050019388244,
+        "over_10": 0
+      },
+      "improved": 141,
+      "worsened": 6
+    }
+  }
+}

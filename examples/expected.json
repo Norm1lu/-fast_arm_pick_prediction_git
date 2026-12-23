@@ -1,0 +1,81 @@
+{
+  "arm1_fruit": {
+    "arm": 1,
+    "sample_id": "rgbd405_1_color_optical_frame:29:1798004532950609375:g14:f9",
+    "camera_frame": "rgbd405_1_color_optical_frame",
+    "point_camera_m": [
+      -0.009032741669216193,
+      0.03399492520838976,
+      0.18609150493284687
+    ],
+    "projection_pixel": [
+      302.75475787254345,
+      302.4118289191432
+    ],
+    "projection_in_group": true,
+    "projection_ambiguous": false,
+    "model_sha256": "5690bf7a7ec69fcb88d94db1944eddf5ca116174a68cf499c9926657fcbbcecd",
+    "calibrated": false,
+    "authorized_for_motion": false
+  },
+  "arm1_group": {
+    "arm": 1,
+    "sample_id": "rgbd405_1_color_optical_frame:29:1798004532950609375:g14:group_rgbd",
+    "camera_frame": "rgbd405_1_color_optical_frame",
+    "point_camera_m": [
+      -0.010157060314668342,
+      0.03142552013741806,
+      0.18693912879098207
+    ],
+    "projection_pixel": [
+      300.468196523702,
+      296.69054787364536
+    ],
+    "projection_in_group": true,
+    "projection_ambiguous": false,
+    "model_sha256": "dad8351f802acc065770e3bacf4a63bd264cc4c8874e76238ef727bbf7918415",
+    "calibrated": false,
+    "authorized_for_motion": false
+  },
+  "arm2_fruit": {
+    "arm": 2,
+    "sample_id": "rgbd405_2_color_optical_frame:21:1797997031964453857:g10:f7",
+    "camera_frame": "rgbd405_2_color_optical_frame",
+    "point_camera_m": [
+      -0.10048633100814186,
+      -0.029536604648455977,
+      0.21664148231502622
+    ],
+    "projection_pixel": [
+      132.5082937413879,
+      185.1544418801847
+    ],
+    "projection_in_group": true,
+    "projection_ambiguous": false,
+    "model_sha256": "5690bf7a7ec69fcb88d94db1944eddf5ca116174a68cf499c9926657fcbbcecd",
+    "calibrated": false,
+    "authorized_for_motion": false
+  },
+  "arm2_group": {
+    "arm": 2,
+    "sample_id": "rgbd405_2_color_optical_frame:21:1797997031964453857:g10:group_rgbd",
+    "camera_frame": "rgbd405_2_color_optical_frame",
+    "point_camera_m": [
+      -0.10070999158779159,
+      -0.028889482258819044,
+      0.21834923885762691
+    ],
+    "projection_pixel": [
+      133.5000872381985,
+      186.71011010596732
+    ],
+    "projection_in_group": true,
+    "projection_ambiguous": false,
+    "model_sha256": "dad8351f802acc065770e3bacf4a63bd264cc4c8874e76238ef727bbf7918415",
+    "calibrated": false,
+    "authorized_for_motion": false
+  },
+  "arm2_rejected": {
+    "scene_rejection": "foreground_at_fruit"
+  }
+}

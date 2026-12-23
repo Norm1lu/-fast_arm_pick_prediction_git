@@ -1,0 +1,14 @@
+{
+  "fruit": {
+    "deployed_path": "models/stem_shared_candidate_20261117.json",
+    "sha256": "5690bf7a7ec69fcb88d94db1944eddf5ca116174a68cf499c9926657fcbbcecd",
+    "previous_sha256": "ed95cad496006d90b442256936d9acbcf5d415fbe07ffd320ba796c662e273d5",
+    "previous_checkpoint": "results/validation/stem_scene_20261218/previous_models/stem_shared_candidate_20261117.json"
+  },
+  "group": {
+    "deployed_path": "models/group_point3d.json",
+    "sha256": "dad8351f802acc065770e3bacf4a63bd264cc4c8874e76238ef727bbf7918415",
+    "previous_sha256": "c82079df2c0a301acb5e0cf53755bbd521e2afec16045908ca68ef2b4279fc4e",
+    "previous_checkpoint": "results/validation/stem_scene_20261218/previous_models/group_point3d.json"
+  }
+}

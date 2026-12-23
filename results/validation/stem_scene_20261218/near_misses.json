@@ -1,0 +1,1248 @@
+{
+  "conditions": [
+    "Same held-out capture and arm, IoU >=0.70, no second group at IoU >=0.20.",
+    "Reference from a new geometric fit on the same frame is a weak label, not physical ground truth.",
+    "Historical no_valid_cut_candidate is from the recorder. Rejection details below are offline replays, not a historical execution trace.",
+    "65535 means overlap of same-class masks and may also mark duplicate instance detections.",
+    "Dataset does not carry all planner, reserved-target, central-region and per-frame context. No controller or physical robot was called."
+  ],
+  "exposures_with_historical_model_event": 2,
+  "matched_observations": 11,
+  "distinct_exposures": 6,
+  "rejection": {
+    "installed": {
+      "static_passed": 2,
+      "projection_ambiguous": 7,
+      "projection_outside_group": 2
+    },
+    "nov28": {
+      "projection_ambiguous": 8,
+      "projection_outside_group": 3
+    },
+    "candidate": {
+      "multiple_stems": 11
+    }
+  },
+  "rows": [
+    {
+      "arm": 1,
+      "stamp_ns": 1795749012770398926,
+      "request_id": 11,
+      "sample_id": "rgbd405_1_color_optical_frame:11:1795749012770398926",
+      "stage": "stem",
+      "input_mode": "fruit",
+      "camera_frame": "rgbd405_1_color_optical_frame",
+      "original_reason": "no_valid_cut_candidate",
+      "association_verified": true,
+      "stem_association_verified": false,
+      "candidate_present": false,
+      "sync_depth": true,
+      "pose_matches": true,
+      "owner_group": 2,
+      "owner_fruit": 1,
+      "stem_pixel_counts_in_group": {
+        "3": 140,
+        "4": 2,
+        "65535": 709
+      },
+      "weak_target_camera_m": [
+        -0.0019021274714945491,
+        -0.011470553518453438,
+        0.12818584239725545
+      ],
+      "matched_group_iou": 0.974012474012474,
+      "matches_in_event_table": 0,
+      "models": {
+        "installed": {
+          "point_camera_m": [
+            -0.0025141631485894322,
+            -0.0022325608879327774,
+            0.1313561461865902
+          ],
+          "error_to_weak_target_mm": 9.786006418772741,
+          "projection_full_xy": [
+            314,
+            224
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            2,
+            3
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": false,
+          "reference_distance_mm": 25.31142009361454,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "static_passed",
+          "static_passed": true
+        },
+        "nov28": {
+          "point_camera_m": [
+            -0.0005042266566306353,
+            -0.007623424753546715,
+            0.12824724707752466
+          ],
+          "error_to_weak_target_mm": 4.093689895037103,
+          "projection_full_xy": [
+            320,
+            207
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            2,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 29.169094509566126,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "candidate": {
+          "point_camera_m": [
+            -0.0005188996665310697,
+            -0.011510131414979696,
+            0.12781216070288792
+          ],
+          "error_to_weak_target_mm": 1.4333609381530221,
+          "projection_full_xy": [
+            320,
+            195
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            2,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 32.72775718831381,
+          "estimate_returned": false,
+          "scene_rejection": "multiple_stems",
+          "first_static_rejection": "multiple_stems",
+          "static_passed": false
+        }
+      },
+      "refit_stem_pixel_counts": {
+        "3": 733
+      },
+      "refit_id": "rgbd405_1_color_optical_frame:11:1795749012770398926:new_detector:g2",
+      "refit_stage": "stem",
+      "historical_events": []
+    },
+    {
+      "arm": 1,
+      "stamp_ns": 1795749012770398926,
+      "request_id": 11,
+      "sample_id": "rgbd405_1_color_optical_frame:11:1795749012770398926:g2:group_rgbd",
+      "stage": "stem",
+      "input_mode": "group",
+      "camera_frame": "rgbd405_1_color_optical_frame",
+      "original_reason": "no_valid_cut_candidate",
+      "association_verified": true,
+      "stem_association_verified": false,
+      "candidate_present": false,
+      "sync_depth": true,
+      "pose_matches": true,
+      "owner_group": 2,
+      "owner_fruit": 0,
+      "stem_pixel_counts_in_group": {
+        "3": 140,
+        "4": 2,
+        "65535": 709
+      },
+      "weak_target_camera_m": [
+        -0.0019021274714945491,
+        -0.011470553518453438,
+        0.12818584239725545
+      ],
+      "matched_group_iou": 0.974012474012474,
+      "matches_in_event_table": 0,
+      "models": {
+        "installed": {
+          "point_camera_m": [
+            -0.0014180673751980066,
+            -0.002702796831727028,
+            0.1289423955604434
+          ],
+          "error_to_weak_target_mm": 8.813639667197203,
+          "projection_full_xy": [
+            318,
+            222
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            2,
+            3
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": false,
+          "reference_distance_mm": 25.513239590155827,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "static_passed",
+          "static_passed": true
+        },
+        "nov28": {
+          "point_camera_m": [
+            -0.00289921835064888,
+            -0.014251859858632088,
+            0.12618277070578188
+          ],
+          "error_to_weak_target_mm": 3.56961501851299,
+          "projection_full_xy": [
+            313,
+            186
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            2,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 36.37978137514026,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "candidate": {
+          "point_camera_m": [
+            -0.0022989491699263453,
+            -0.013440244540106505,
+            0.12723665428347886
+          ],
+          "error_to_weak_target_mm": 2.2221854685110687,
+          "projection_full_xy": [
+            315,
+            189
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            2,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 35.69034006569198,
+          "estimate_returned": false,
+          "scene_rejection": "multiple_stems",
+          "first_static_rejection": "multiple_stems",
+          "static_passed": false
+        }
+      },
+      "refit_stem_pixel_counts": {
+        "3": 733
+      },
+      "refit_id": "rgbd405_1_color_optical_frame:11:1795749012770398926:new_detector:g2",
+      "refit_stage": "stem",
+      "historical_events": []
+    },
+    {
+      "arm": 1,
+      "stamp_ns": 1795751498073920410,
+      "request_id": 23,
+      "sample_id": "rgbd405_1_color_optical_frame:23:1795751498073920410",
+      "stage": "stem",
+      "input_mode": "fruit",
+      "camera_frame": "rgbd405_1_color_optical_frame",
+      "original_reason": "no_valid_cut_candidate",
+      "association_verified": true,
+      "stem_association_verified": false,
+      "candidate_present": false,
+      "sync_depth": true,
+      "pose_matches": true,
+      "owner_group": 5,
+      "owner_fruit": 2,
+      "stem_pixel_counts_in_group": {
+        "7": 7,
+        "8": 12,
+        "65535": 829
+      },
+      "weak_target_camera_m": [
+        -0.0032974978717183845,
+        -0.013007357585740453,
+        0.12797435614262836
+      ],
+      "matched_group_iou": 0.9759833242704369,
+      "matches_in_event_table": 0,
+      "models": {
+        "installed": {
+          "point_camera_m": [
+            -0.004375404372694902,
+            -0.0022764112800359726,
+            0.12929445505142212
+          ],
+          "error_to_weak_target_mm": 10.865438425105475,
+          "projection_full_xy": [
+            309,
+            224
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            5,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 25.23417310683092,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "nov28": {
+          "point_camera_m": [
+            -0.0014879158698022366,
+            -0.014368606731295586,
+            0.12658741930499673
+          ],
+          "error_to_weak_target_mm": 2.655405816351443,
+          "projection_full_xy": [
+            317,
+            186
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            0,
+            0
+          ],
+          "projection_in_group": false,
+          "projection_ambiguous": false,
+          "reference_distance_mm": 36.260583444996286,
+          "estimate_returned": false,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_outside_group",
+          "static_passed": false
+        },
+        "candidate": {
+          "point_camera_m": [
+            -0.002893945318646729,
+            -0.012250566622242332,
+            0.12742688111029565
+          ],
+          "error_to_weak_target_mm": 1.0175048582443085,
+          "projection_full_xy": [
+            313,
+            193
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            5,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 34.27468924022417,
+          "estimate_returned": false,
+          "scene_rejection": "multiple_stems",
+          "first_static_rejection": "multiple_stems",
+          "static_passed": false
+        }
+      },
+      "refit_stem_pixel_counts": {
+        "3": 830
+      },
+      "refit_id": "rgbd405_1_color_optical_frame:23:1795751498073920410:new_detector:g2",
+      "refit_stage": "stem",
+      "historical_events": []
+    },
+    {
+      "arm": 1,
+      "stamp_ns": 1795751498073920410,
+      "request_id": 23,
+      "sample_id": "rgbd405_1_color_optical_frame:23:1795751498073920410:g5:group_rgbd",
+      "stage": "stem",
+      "input_mode": "group",
+      "camera_frame": "rgbd405_1_color_optical_frame",
+      "original_reason": "no_valid_cut_candidate",
+      "association_verified": true,
+      "stem_association_verified": false,
+      "candidate_present": false,
+      "sync_depth": true,
+      "pose_matches": true,
+      "owner_group": 5,
+      "owner_fruit": 0,
+      "stem_pixel_counts_in_group": {
+        "7": 7,
+        "8": 12,
+        "65535": 829
+      },
+      "weak_target_camera_m": [
+        -0.0032974978717183845,
+        -0.013007357585740453,
+        0.12797435614262836
+      ],
+      "matched_group_iou": 0.9759833242704369,
+      "matches_in_event_table": 0,
+      "models": {
+        "installed": {
+          "point_camera_m": [
+            -0.0028799843275919557,
+            -0.0027286428958177567,
+            0.129864820279181
+          ],
+          "error_to_weak_target_mm": 10.459452561580523,
+          "projection_full_xy": [
+            313,
+            222
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            5,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 26.059697158428005,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "nov28": {
+          "point_camera_m": [
+            -0.0037044940545456484,
+            -0.013187948614358902,
+            0.12760188314132392
+          ],
+          "error_to_weak_target_mm": 0.5805128328936157,
+          "projection_full_xy": [
+            310,
+            190
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            5,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 35.50687980594876,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "candidate": {
+          "point_camera_m": [
+            -0.003629755083238706,
+            -0.013227900046331342,
+            0.12792982964310795
+          ],
+          "error_to_weak_target_mm": 0.40126853937268114,
+          "projection_full_xy": [
+            311,
+            190
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            5,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 35.61164948910068,
+          "estimate_returned": false,
+          "scene_rejection": "multiple_stems",
+          "first_static_rejection": "multiple_stems",
+          "static_passed": false
+        }
+      },
+      "refit_stem_pixel_counts": {
+        "3": 830
+      },
+      "refit_id": "rgbd405_1_color_optical_frame:23:1795751498073920410:new_detector:g2",
+      "refit_stage": "stem",
+      "historical_events": []
+    },
+    {
+      "arm": 1,
+      "stamp_ns": 1795751504734047607,
+      "request_id": 26,
+      "sample_id": "rgbd405_1_color_optical_frame:26:1795751504734047607",
+      "stage": "stem",
+      "input_mode": "fruit",
+      "camera_frame": "rgbd405_1_color_optical_frame",
+      "original_reason": "no_valid_cut_candidate",
+      "association_verified": true,
+      "stem_association_verified": false,
+      "candidate_present": false,
+      "sync_depth": true,
+      "pose_matches": true,
+      "owner_group": 5,
+      "owner_fruit": 2,
+      "stem_pixel_counts_in_group": {
+        "7": 74,
+        "10": 39,
+        "65535": 773
+      },
+      "weak_target_camera_m": [
+        0.002492831753474164,
+        0.007836848859204363,
+        0.1257174149936822
+      ],
+      "matched_group_iou": 0.9788359788359788,
+      "matches_in_event_table": 0,
+      "models": {
+        "installed": {
+          "point_camera_m": [
+            -0.00020398246124386787,
+            0.008824683725833893,
+            0.1286470927298069
+          ],
+          "error_to_weak_target_mm": 4.1026377210252205,
+          "projection_full_xy": [
+            321,
+            258
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            0,
+            0
+          ],
+          "projection_in_group": false,
+          "projection_ambiguous": false,
+          "reference_distance_mm": 25.058924632402665,
+          "estimate_returned": false,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_outside_group",
+          "static_passed": false
+        },
+        "nov28": {
+          "point_camera_m": [
+            0.0038153170607984066,
+            0.004371296614408493,
+            0.12768903886899352
+          ],
+          "error_to_weak_target_mm": 4.200752367754597,
+          "projection_full_xy": [
+            334,
+            244
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            5,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 29.970910814273616,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "candidate": {
+          "point_camera_m": [
+            0.0025980108184739947,
+            0.008383987937122583,
+            0.12629384407773614
+          ],
+          "error_to_weak_target_mm": 0.8016821659752152,
+          "projection_full_xy": [
+            330,
+            257
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            5,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 25.568271433897213,
+          "estimate_returned": false,
+          "scene_rejection": "multiple_stems",
+          "first_static_rejection": "multiple_stems",
+          "static_passed": false
+        }
+      },
+      "refit_stem_pixel_counts": {
+        "3": 928
+      },
+      "refit_id": "rgbd405_1_color_optical_frame:26:1795751504734047607:new_detector:g2",
+      "refit_stage": "stem",
+      "historical_events": []
+    },
+    {
+      "arm": 1,
+      "stamp_ns": 1795751504734047607,
+      "request_id": 26,
+      "sample_id": "rgbd405_1_color_optical_frame:26:1795751504734047607:g5:group_rgbd",
+      "stage": "stem",
+      "input_mode": "group",
+      "camera_frame": "rgbd405_1_color_optical_frame",
+      "original_reason": "no_valid_cut_candidate",
+      "association_verified": true,
+      "stem_association_verified": false,
+      "candidate_present": false,
+      "sync_depth": true,
+      "pose_matches": true,
+      "owner_group": 5,
+      "owner_fruit": 0,
+      "stem_pixel_counts_in_group": {
+        "7": 74,
+        "10": 39,
+        "65535": 773
+      },
+      "weak_target_camera_m": [
+        0.002492831753474164,
+        0.007836848859204363,
+        0.1257174149936822
+      ],
+      "matched_group_iou": 0.9788359788359788,
+      "matches_in_event_table": 0,
+      "models": {
+        "installed": {
+          "point_camera_m": [
+            0.0022728964686393738,
+            0.008800309151411057,
+            0.12644100678153336
+          ],
+          "error_to_weak_target_mm": 1.2248315556108191,
+          "projection_full_xy": [
+            329,
+            258
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            5,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 22.10369933565492,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "nov28": {
+          "point_camera_m": [
+            0.001269510481506586,
+            0.007738946005702019,
+            0.12425792799331248
+          ],
+          "error_to_weak_target_mm": 1.9068828509954299,
+          "projection_full_xy": [
+            326,
+            255
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            5,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 22.439547771537114,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "candidate": {
+          "point_camera_m": [
+            0.001262569585833262,
+            0.007845419066143222,
+            0.12451801873976365
+          ],
+          "error_to_weak_target_mm": 1.7181879476615194,
+          "projection_full_xy": [
+            326,
+            255
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            5,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 22.374729236406527,
+          "estimate_returned": false,
+          "scene_rejection": "multiple_stems",
+          "first_static_rejection": "multiple_stems",
+          "static_passed": false
+        }
+      },
+      "refit_stem_pixel_counts": {
+        "3": 928
+      },
+      "refit_id": "rgbd405_1_color_optical_frame:26:1795751504734047607:new_detector:g2",
+      "refit_stage": "stem",
+      "historical_events": []
+    },
+    {
+      "arm": 1,
+      "stamp_ns": 1795751523549060547,
+      "request_id": 35,
+      "sample_id": "rgbd405_1_color_optical_frame:35:1795751523549060547",
+      "stage": "stem",
+      "input_mode": "fruit",
+      "camera_frame": "rgbd405_1_color_optical_frame",
+      "original_reason": "no_valid_cut_candidate",
+      "association_verified": true,
+      "stem_association_verified": false,
+      "candidate_present": false,
+      "sync_depth": true,
+      "pose_matches": true,
+      "owner_group": 7,
+      "owner_fruit": 2,
+      "stem_pixel_counts_in_group": {
+        "8": 101,
+        "9": 1,
+        "65535": 830
+      },
+      "weak_target_camera_m": [
+        0.008904535544772831,
+        -0.0010687588449801665,
+        0.12682514356206734
+      ],
+      "matched_group_iou": 0.9726675828370743,
+      "matches_in_event_table": 0,
+      "models": {
+        "installed": {
+          "point_camera_m": [
+            0.005913761327974498,
+            -1.5310943126678467e-05,
+            0.13038630783557892
+          ],
+          "error_to_weak_target_mm": 4.768267387712277,
+          "projection_full_xy": [
+            340,
+            230
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            0,
+            0
+          ],
+          "projection_in_group": false,
+          "projection_ambiguous": false,
+          "reference_distance_mm": 25.775134236095187,
+          "estimate_returned": false,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_outside_group",
+          "static_passed": false
+        },
+        "nov28": {
+          "point_camera_m": [
+            0.009884391794912517,
+            -0.002726510167121887,
+            0.1282640085555613
+          ],
+          "error_to_weak_target_mm": 2.4038698355990116,
+          "projection_full_xy": [
+            352,
+            222
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            7,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 28.796816652487024,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "candidate": {
+          "point_camera_m": [
+            0.008578292676247656,
+            0.0018601315096020699,
+            0.1261279492173344
+          ],
+          "error_to_weak_target_mm": 3.028351543786817,
+          "projection_full_xy": [
+            349,
+            236
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            7,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 23.713920070055043,
+          "estimate_returned": false,
+          "scene_rejection": "multiple_stems",
+          "first_static_rejection": "multiple_stems",
+          "static_passed": false
+        }
+      },
+      "refit_stem_pixel_counts": {
+        "3": 936
+      },
+      "refit_id": "rgbd405_1_color_optical_frame:35:1795751523549060547:new_detector:g2",
+      "refit_stage": "stem",
+      "historical_events": []
+    },
+    {
+      "arm": 1,
+      "stamp_ns": 1795751523549060547,
+      "request_id": 35,
+      "sample_id": "rgbd405_1_color_optical_frame:35:1795751523549060547:g7:group_rgbd",
+      "stage": "stem",
+      "input_mode": "group",
+      "camera_frame": "rgbd405_1_color_optical_frame",
+      "original_reason": "no_valid_cut_candidate",
+      "association_verified": true,
+      "stem_association_verified": false,
+      "candidate_present": false,
+      "sync_depth": true,
+      "pose_matches": true,
+      "owner_group": 7,
+      "owner_fruit": 0,
+      "stem_pixel_counts_in_group": {
+        "8": 101,
+        "9": 1,
+        "65535": 830
+      },
+      "weak_target_camera_m": [
+        0.008904535544772831,
+        -0.0010687588449801665,
+        0.12682514356206734
+      ],
+      "matched_group_iou": 0.9726675828370743,
+      "matches_in_event_table": 0,
+      "models": {
+        "installed": {
+          "point_camera_m": [
+            0.008469899301417172,
+            8.766353130340576e-05,
+            0.12735676346346736
+          ],
+          "error_to_weak_target_mm": 1.344931632452829,
+          "projection_full_xy": [
+            348,
+            231
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            7,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 24.51754571338578,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "nov28": {
+          "point_camera_m": [
+            0.00883295910898596,
+            -0.0010352376848459244,
+            0.1271372518967837
+          ],
+          "error_to_weak_target_mm": 0.32196034994409456,
+          "projection_full_xy": [
+            349,
+            227
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            7,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 25.624908614647595,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "candidate": {
+          "point_camera_m": [
+            0.00863544012827333,
+            -0.001150398289610166,
+            0.12693916763237212
+          ],
+          "error_to_weak_target_mm": 0.3034449385134043,
+          "projection_full_xy": [
+            349,
+            227
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            7,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 25.641923748300265,
+          "estimate_returned": false,
+          "scene_rejection": "multiple_stems",
+          "first_static_rejection": "multiple_stems",
+          "static_passed": false
+        }
+      },
+      "refit_stem_pixel_counts": {
+        "3": 936
+      },
+      "refit_id": "rgbd405_1_color_optical_frame:35:1795751523549060547:new_detector:g2",
+      "refit_stage": "stem",
+      "historical_events": []
+    },
+    {
+      "arm": 1,
+      "stamp_ns": 1795768995140749756,
+      "request_id": 48,
+      "sample_id": "rgbd405_1_color_optical_frame:48:1795768995140749756",
+      "stage": "stem",
+      "input_mode": "fruit",
+      "camera_frame": "rgbd405_1_color_optical_frame",
+      "original_reason": "no_valid_cut_candidate",
+      "association_verified": true,
+      "stem_association_verified": false,
+      "candidate_present": false,
+      "sync_depth": true,
+      "pose_matches": true,
+      "owner_group": 2,
+      "owner_fruit": 1,
+      "stem_pixel_counts_in_group": {
+        "9": 75,
+        "11": 9,
+        "65535": 315
+      },
+      "weak_target_camera_m": [
+        -0.003156586916011571,
+        0.00851980453724065,
+        0.125997034540117
+      ],
+      "matched_group_iou": 0.9670062001771479,
+      "matches_in_event_table": 1,
+      "models": {
+        "installed": {
+          "point_camera_m": [
+            -0.0038785964061389677,
+            0.0016317926347255707,
+            0.12868844950571656
+          ],
+          "error_to_weak_target_mm": 7.430324366410715,
+          "projection_full_xy": [
+            310,
+            236
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            2,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 23.40177421260294,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "nov28": {
+          "point_camera_m": [
+            -0.0012380483603919856,
+            0.003573780879378319,
+            0.12458389112725854
+          ],
+          "error_to_weak_target_mm": 5.490074181542357,
+          "projection_full_xy": [
+            318,
+            242
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            0,
+            0
+          ],
+          "projection_in_group": false,
+          "projection_ambiguous": false,
+          "reference_distance_mm": 20.344218390530997,
+          "estimate_returned": false,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_outside_group",
+          "static_passed": false
+        },
+        "candidate": {
+          "point_camera_m": [
+            -0.002335461256734561,
+            0.007981325034052134,
+            0.12611134338658303
+          ],
+          "error_to_weak_target_mm": 0.9885717151818848,
+          "projection_full_xy": [
+            315,
+            255
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            2,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 16.432120616114403,
+          "estimate_returned": false,
+          "scene_rejection": "multiple_stems",
+          "first_static_rejection": "multiple_stems",
+          "static_passed": false
+        }
+      },
+      "refit_stem_pixel_counts": {
+        "3": 311
+      },
+      "refit_id": "rgbd405_1_color_optical_frame:48:1795768995140749756:new_detector:g2",
+      "refit_stage": "stem",
+      "historical_events": [
+        {
+          "target_id": "5f708f89cc5148c8a7499b734ad0f1de",
+          "source": "model_prediction",
+          "group_verified": true,
+          "outcome": "unknown"
+        }
+      ]
+    },
+    {
+      "arm": 1,
+      "stamp_ns": 1795768995140749756,
+      "request_id": 48,
+      "sample_id": "rgbd405_1_color_optical_frame:48:1795768995140749756:g2:group_rgbd",
+      "stage": "stem",
+      "input_mode": "group",
+      "camera_frame": "rgbd405_1_color_optical_frame",
+      "original_reason": "no_valid_cut_candidate",
+      "association_verified": true,
+      "stem_association_verified": false,
+      "candidate_present": false,
+      "sync_depth": true,
+      "pose_matches": true,
+      "owner_group": 2,
+      "owner_fruit": 0,
+      "stem_pixel_counts_in_group": {
+        "9": 75,
+        "11": 9,
+        "65535": 315
+      },
+      "weak_target_camera_m": [
+        -0.003156586916011571,
+        0.00851980453724065,
+        0.125997034540117
+      ],
+      "matched_group_iou": 0.9670062001771479,
+      "matches_in_event_table": 1,
+      "models": {
+        "installed": {
+          "point_camera_m": [
+            -0.0037050640676170588,
+            0.0005817245692014694,
+            0.12511570152128115
+          ],
+          "error_to_weak_target_mm": 8.00566603443514,
+          "projection_full_xy": [
+            310,
+            232
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            2,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 23.547905206062957,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "nov28": {
+          "point_camera_m": [
+            -0.003745121182873845,
+            0.006815748289227486,
+            0.12303582578897476
+          ],
+          "error_to_weak_target_mm": 3.46683393711108,
+          "projection_full_xy": [
+            310,
+            252
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            2,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 17.221645708674657,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "candidate": {
+          "point_camera_m": [
+            -0.0028522147913463414,
+            0.009157618507742882,
+            0.12358576653059572
+          ],
+          "error_to_weak_target_mm": 2.5127002338085815,
+          "projection_full_xy": [
+            313,
+            260
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            2,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 14.816177952737245,
+          "estimate_returned": false,
+          "scene_rejection": "multiple_stems",
+          "first_static_rejection": "multiple_stems",
+          "static_passed": false
+        }
+      },
+      "refit_stem_pixel_counts": {
+        "3": 311
+      },
+      "refit_id": "rgbd405_1_color_optical_frame:48:1795768995140749756:new_detector:g2",
+      "refit_stage": "stem",
+      "historical_events": [
+        {
+          "target_id": "5f708f89cc5148c8a7499b734ad0f1de",
+          "source": "model_prediction",
+          "group_verified": true,
+          "outcome": "unknown"
+        }
+      ]
+    },
+    {
+      "arm": 1,
+      "stamp_ns": 1795769136239980713,
+      "request_id": 67,
+      "sample_id": "rgbd405_1_color_optical_frame:67:1795769136239980713",
+      "stage": "stem",
+      "input_mode": "fruit",
+      "camera_frame": "rgbd405_1_color_optical_frame",
+      "original_reason": "no_valid_cut_candidate",
+      "association_verified": true,
+      "stem_association_verified": false,
+      "candidate_present": false,
+      "sync_depth": true,
+      "pose_matches": true,
+      "owner_group": 4,
+      "owner_fruit": 3,
+      "stem_pixel_counts_in_group": {
+        "5": 147,
+        "7": 31,
+        "65535": 222
+      },
+      "weak_target_camera_m": [
+        0.0006573051146711732,
+        0.008110003956981592,
+        0.12303581501775548
+      ],
+      "matched_group_iou": 0.9496615905245347,
+      "matches_in_event_table": 1,
+      "models": {
+        "installed": {
+          "point_camera_m": [
+            -0.0001590931206010282,
+            0.0007038488984107971,
+            0.12354741431772709
+          ],
+          "error_to_weak_target_mm": 7.468558942251228,
+          "projection_full_xy": [
+            321,
+            233
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            4,
+            65535
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": true,
+          "reference_distance_mm": 20.5257620815752,
+          "estimate_returned": true,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_ambiguous",
+          "static_passed": false
+        },
+        "nov28": {
+          "point_camera_m": [
+            0.0021092870738357306,
+            0.002450227737426758,
+            0.1203122747829184
+          ],
+          "error_to_weak_target_mm": 6.446626239821434,
+          "projection_full_xy": [
+            329,
+            239
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            0,
+            0
+          ],
+          "projection_in_group": false,
+          "projection_ambiguous": false,
+          "reference_distance_mm": 18.359448614269535,
+          "estimate_returned": false,
+          "scene_rejection": null,
+          "first_static_rejection": "projection_outside_group",
+          "static_passed": false
+        },
+        "candidate": {
+          "point_camera_m": [
+            -0.000635890057310462,
+            0.00741978082805872,
+            0.12089916446711868
+          ],
+          "error_to_weak_target_mm": 2.5911459426426076,
+          "projection_full_xy": [
+            320,
+            255
+          ],
+          "projection_ids_fruit_group_stem": [
+            0,
+            4,
+            7
+          ],
+          "projection_in_group": true,
+          "projection_ambiguous": false,
+          "reference_distance_mm": 13.479353192347954,
+          "estimate_returned": false,
+          "scene_rejection": "multiple_stems",
+          "first_static_rejection": "multiple_stems",
+          "static_passed": false
+        }
+      },
+      "refit_stem_pixel_counts": {
+        "4": 294
+      },
+      "refit_id": "rgbd405_1_color_optical_frame:67:1795769136239980713:new_detector:g2",
+      "refit_stage": "stem",
+      "historical_events": [
+        {
+          "target_id": "68e0899320004ccc9b886c077e9652c9",
+          "source": "model_prediction",
+          "group_verified": true,
+          "outcome": "unknown"
+        }
+      ]
+    }
+  ]
+}

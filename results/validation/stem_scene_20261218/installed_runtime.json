@@ -1,0 +1,21 @@
+{
+  "method": "Installed estimate only, test RGB-D converted to failed requests. Group reference placeholder not used by prediction. Wall times exclude database, ROS and motion. First 10 per branch omitted.",
+  "hashes": [
+    "5690bf7a7ec69fcb88d94db1944eddf5ca116174a68cf499c9926657fcbbcecd",
+    "dad8351f802acc065770e3bacf4a63bd264cc4c8874e76238ef727bbf7918415"
+  ],
+  "fruit": {
+    "n": 864,
+    "mean_ms": 7.184998839120369,
+    "median_ms": 7.222602,
+    "p95_ms": 9.94931415,
+    "max_ms": 14.272243
+  },
+  "group": {
+    "n": 864,
+    "mean_ms": 6.346432648148148,
+    "median_ms": 6.2924685,
+    "p95_ms": 8.052662399999996,
+    "max_ms": 10.318669
+  }
+}

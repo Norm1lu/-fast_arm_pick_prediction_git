@@ -1,0 +1,3 @@
+# Offline inference and HTML preview. Skip pip if system numpy and cv2 are available.
+numpy>=1.24
+opencv-python-headless>=4.6

@@ -1,0 +1,504 @@
+{
+  "project": "fast_arm_robot",
+  "base_commit": "38ec19ecd0db96521107a402a694ba8c8960bf4b",
+  "snapshot": "working_tree",
+  "exported_at": "2026-12-23T14:30:57+08:00",
+  "files": [
+    {
+      "path": "CMakeLists.txt",
+      "sha256": "19800937e6d76b8586d4ad750a4a6253011859daefb9464123a2b0d7a5cadc25",
+      "source_path": "src/learning/fast_arm_stem_learning/CMakeLists.txt",
+      "delivered_sha256": "fe19dac7b0b56c2294cb7286dd74cb8da0a9bd75dddbda1358cfffd59fe190c7"
+    },
+    {
+      "path": "docs/MODEL.md",
+      "sha256": "2d2540682acc6c43b09e5ac3ef5e28e41d70e6a3825f6ae7f0b95eeba0536c21",
+      "delivered_sha256": "3390223b1c2fdef9628845c20a4e54624e0da0e5e25c51ec1a80087869bdaaf8",
+      "source_path": "src/learning/fast_arm_stem_learning/README.md"
+    },
+    {
+      "path": "fast_arm_stem_learning/__init__.py",
+      "sha256": "de875c8061c907660b2c854c5f8c969067f229697414ba8e33f56fb3205e5640",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/__init__.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/deployment.py",
+      "sha256": "e002a6fcb063fd2dd2f367a1861eb1cb3ce922c1253c703b33016a192ed4573a",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/deployment.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/fallback_diagnostic.py",
+      "sha256": "11201f4f2ad97965f6319c1ef2f1a629835d12964486376f6447572179ed8f05",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/fallback_diagnostic.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/group_point3d.py",
+      "sha256": "58a361738846bc80d234390ce00ba05f0c0f84abff3c2ecef5e42705fce27225",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/group_point3d.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/leaf_augmentation.py",
+      "sha256": "9219b8932e7aff43f82cf7f95af6b3441d39c3eae5915fa560189ca154078b68",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/leaf_augmentation.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/localizer.py",
+      "sha256": "902a2af62dc0428307d159e75954ce8fc0732493ef5c88acbd92561ff65e6e30",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/localizer.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/npu_features.py",
+      "sha256": "5de8a561caa567b8e270b5619f3acb183b2f97589eb65e83d65accf6fb310465",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/npu_features.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/overlay.py",
+      "sha256": "4e2e9a38d95a9901b8bd7b355e49e0ad7a8246cf3054d52f3c5293ec856032d1",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/overlay.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/point3d.py",
+      "sha256": "4653d25b277c1f7da2eeb9a9ff9f9a906bea7ae2db2395badf0b55f69a2c8aeb",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/point3d.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/sample_store.py",
+      "sha256": "b6f324f9831e4f85fe8c124d6f0a75cf2e0ddf7354fe972bfd2351c525dc1879",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/sample_store.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/scene_occlusion.py",
+      "sha256": "f653eca806c23a79a8b043f46e15d8a0ffabfefa920250afb1a43517b5ed2348",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/scene_occlusion.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/scene_refinement.py",
+      "sha256": "2b758c99855a0726ad3423fb7e7b4fcb70546c2e7ee9ce244335d48de3d99258",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/scene_refinement.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/scorer.py",
+      "sha256": "53a13e0afb3e40aebd5f968cadf18b70a274b1dfd5109e9ab2d73403a7705f0c",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/scorer.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/spatial.py",
+      "sha256": "2116f13eb493185228e4a5af175dad6ae6f280d46fb1776f65e49084a7693318",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/spatial.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/spatial_data.py",
+      "sha256": "d4e00ba1d9eabdd1c3e641b5f822f73f5aa1feb7d4675494acbc39c60fd853e4",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/spatial_data.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/stem_extension.py",
+      "sha256": "9c4816e0d950b3d789f33cd83825adafb3a92ca8d35ce71feddc329a3e9f0d65",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/stem_extension.py"
+    },
+    {
+      "path": "fast_arm_stem_learning/training_dataset.py",
+      "sha256": "1117e2b448781f3f249a56432b4cefad10b3e955762dc34e33f800d56ce94539",
+      "source_path": "src/learning/fast_arm_stem_learning/fast_arm_stem_learning/training_dataset.py"
+    },
+    {
+      "path": "learning_node.py",
+      "sha256": "50703c1da8d31f94c6b7809627eed17b2712b3dfc6d6c2f1aa2df85de5532e93",
+      "source_path": "src/learning/fast_arm_stem_learning/learning_node.py",
+      "delivered_sha256": "d2b3dc5f73dfd1db37d58cff101c2063a4750c5403814ff88eaeb57a3a54a837"
+    },
+    {
+      "path": "models/group_point3d.json",
+      "sha256": "dad8351f802acc065770e3bacf4a63bd264cc4c8874e76238ef727bbf7918415",
+      "source_path": "src/learning/fast_arm_stem_learning/models/group_point3d.json"
+    },
+    {
+      "path": "models/stem_shared_candidate_20261117.json",
+      "sha256": "5690bf7a7ec69fcb88d94db1944eddf5ca116174a68cf499c9926657fcbbcecd",
+      "source_path": "src/learning/fast_arm_stem_learning/models/stem_shared_candidate_20261117.json"
+    },
+    {
+      "path": "package.xml",
+      "sha256": "17a19dbbc08cbefc0b46789f1312c34bd040350b566a14cda5ceacc9d6d56077",
+      "source_path": "src/learning/fast_arm_stem_learning/package.xml"
+    },
+    {
+      "path": "tests/test_batch_train.py",
+      "sha256": "208958b5469a84162e6f57652487146e932881da6b0baa5967eb13474fa8f9a2",
+      "delivered_sha256": "f0dfc6cae4afd2f7b16004efe37a499a3227f36dfdf8f1129fa1f4be25aa30d9",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_batch_train.py"
+    },
+    {
+      "path": "tests/test_camera_sample_contract.py",
+      "sha256": "510a2dcccaa2145f9ec5192ce3ad559d8bd2d587e43de12a202efc7217d7e08c",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_camera_sample_contract.py"
+    },
+    {
+      "path": "tests/test_fallback_diagnostic.py",
+      "sha256": "cb00f78c80d5c330f785431c43ba2cb25fc098c4729dd5249fc4a15980eba767",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_fallback_diagnostic.py"
+    },
+    {
+      "path": "tests/test_fitted_only.py",
+      "sha256": "74bf76be62d39b1a1a80aa1a4cba2a45cb1bb512f338c0b2498be796aae736b5",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_fitted_only.py"
+    },
+    {
+      "path": "tests/test_group_fit_learning.py",
+      "sha256": "bf50f894bfdfec0be370c2799155383fb00e50982fd73529a9978b927e49ad5e",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_group_fit_learning.py"
+    },
+    {
+      "path": "tests/test_group_point3d.py",
+      "sha256": "92c13dccfdad713affe0ef0bcc0a19c77b0e75fcb8ab2f8cc811a737886826c8",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_group_point3d.py"
+    },
+    {
+      "path": "tests/test_leaf_augmentation_shapes.py",
+      "sha256": "d0b515fd43f44ca1a7b9bf6774dc579e926344a4bb4282985da91933af11bef2",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_leaf_augmentation_shapes.py"
+    },
+    {
+      "path": "tests/test_learning.py",
+      "sha256": "208e653486616d10bcaeeb8144581c43545629fd22e319844d7673ba0f7ba455",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_learning.py"
+    },
+    {
+      "path": "tests/test_legacy_scene_baseline.py",
+      "sha256": "1774b4e5127dd4fb665d3a1bd7ac973f27b5af635abe1df366aaa29387164f7c",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_legacy_scene_baseline.py"
+    },
+    {
+      "path": "tests/test_model_deployment.py",
+      "sha256": "edbe2a5b628a61ff85f99b693ec54836e10a0e13fa7b33609c0b0a388b7fb60b",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_model_deployment.py"
+    },
+    {
+      "path": "tests/test_npu_augmentation.py",
+      "sha256": "6831a5e4ac97d9ace6f98345dbed5c61013b4821f6b7970c2fda35106146fa81",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_npu_augmentation.py"
+    },
+    {
+      "path": "tests/test_npu_fallback.py",
+      "sha256": "2380ea88ef5904b92b82f24d3e700d7f4dfc90b04ce1054a49af36e1586615e3",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_npu_fallback.py"
+    },
+    {
+      "path": "tests/test_npu_features.py",
+      "sha256": "95e7faef1bc2e46d1a9a738777dbd4ea87dbdb2d26230e7cf319a2cbff0d945f",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_npu_features.py"
+    },
+    {
+      "path": "tests/test_overlay.py",
+      "sha256": "14e219f126fe66fae94b5ef9f2fd25d82f6e980dd155dcf83fa2ff4825ba30c7",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_overlay.py"
+    },
+    {
+      "path": "tests/test_point3d.py",
+      "sha256": "12ef1600df9d430aeac0ccae252f73582c7132d67318d65e12bd1098de48a747",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_point3d.py"
+    },
+    {
+      "path": "tests/test_record_only.py",
+      "sha256": "f922f3f8d8ac60eee8b6820704f9d4c9667e2940e1ff5269f320c086e117853c",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_record_only.py"
+    },
+    {
+      "path": "tests/test_ros_transport.py",
+      "sha256": "d144f2a8c18c80f4cc08f3f3f3926625847be93c67e63769529840d5fffd6d32",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_ros_transport.py"
+    },
+    {
+      "path": "tests/test_sample_store.py",
+      "sha256": "2e5429020fd31a2edd9b7942a4662d70cf6667d04fa589fee7870f298534ea74",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_sample_store.py"
+    },
+    {
+      "path": "tests/test_scene_occlusion.py",
+      "sha256": "7d7cd1838162ee5c505f6233c65451686fd1640af5f53d49bc6b927788e6ba38",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_scene_occlusion.py"
+    },
+    {
+      "path": "tests/test_scene_refinement.py",
+      "sha256": "653f59bb0cecea822a44ab677a23807577439df3864c9c0a1b83216229a93691",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_scene_refinement.py"
+    },
+    {
+      "path": "tests/test_spatial_data.py",
+      "sha256": "dd870804fa5a7e83549e439214fcc3a081d5705bab7a69079f6f0d710d8a529a",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_spatial_data.py"
+    },
+    {
+      "path": "tests/test_spatial_heatmap.py",
+      "sha256": "fdf731c5b26b1a290b0e596a4e3c8c3081f416c849162e892f9be6eecb2c149a",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_spatial_heatmap.py"
+    },
+    {
+      "path": "tests/test_spatial_npu.py",
+      "sha256": "27ff5101ff684b76e660b7b1e442af2e028e9f00437807824a724f45b9e165fc",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_spatial_npu.py"
+    },
+    {
+      "path": "tests/test_stem_extension.py",
+      "sha256": "d48da6cf30c1b304adb6447dcd9029536c32fbf9a432f8a2c6dd8b4bead7b929",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_stem_extension.py"
+    },
+    {
+      "path": "tests/test_training_dataset.py",
+      "sha256": "9e6fdb7ba85bfaaf6de713fb153579acd50d658c6298a6a5035b4796004cdca2",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_training_dataset.py"
+    },
+    {
+      "path": "tests/test_xyz_shadow.py",
+      "sha256": "e8a47037b5e72216bcb3c71bbfcde5486d9e282ad6772498e6bf6f549df78d88",
+      "source_path": "src/learning/fast_arm_stem_learning/tests/test_xyz_shadow.py"
+    },
+    {
+      "path": "tools/audit_extension_runtime.py",
+      "sha256": "d7fbb156e388b3ee820d2d349f60915a6e3ef7c604ff550a8229750c3bae84b9",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/audit_extension_runtime.py",
+      "delivered_sha256": "27a1d1fcc7e2e95624f28f0a7bb7086bbc9ed41ff82d2835b24271dc3103f629"
+    },
+    {
+      "path": "tools/audit_mujoco_occlusion.py",
+      "sha256": "2df203c24f5990ab1e16a0b9e0e0b52c1ad670ca93cb7d8489d18a7c57257397",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/audit_mujoco_occlusion.py",
+      "delivered_sha256": "b6fb47ac2a0ab75b588b3a8b68540fd5708e4733886a9e3aefc234f55af06077"
+    },
+    {
+      "path": "tools/audit_neighbour.py",
+      "sha256": "8b04d09bbdb27e7a5f3dd4c6191e3cf0d863221f8ef3f679c3409c4744ef5f80",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/audit_neighbour.py",
+      "delivered_sha256": "55ab8e36019758f921b372c5b0f9f29b51d0d5d4d2a4c92df4d1ba45a831d5d9"
+    },
+    {
+      "path": "tools/audit_scene.py",
+      "sha256": "85a26ebda24f96e9532c4842bb689db5b430faaa4723915c79968fb54ec8002c",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/audit_scene.py",
+      "delivered_sha256": "2b09f5f269c6e79437a71b9d6972d697193a2cbe951876c0852c00cc6fbbf5a4"
+    },
+    {
+      "path": "tools/consolidate_training.py",
+      "sha256": "d323f284848e27066f5275dbe51f31fd59c9826c4fe48fc27fdc4f32ac32701c",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/consolidate_training.py",
+      "delivered_sha256": "73cf458ca759c9202974e1bd23cf91398736d24501b30bd866d1cf28a6acd470"
+    },
+    {
+      "path": "tools/evaluate_stem_extension.py",
+      "sha256": "1404650e1f6664bdfe2012f635f311b1c5f3dd9d2bcaeb73b8e966026af7a659",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/evaluate_stem_extension.py"
+    },
+    {
+      "path": "tools/export_mujoco_stems.py",
+      "sha256": "2c083be9f1bd78625f95ec117573fd1c069ebfe7e0b76e4d650687bb8e493d80",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/export_mujoco_stems.py",
+      "delivered_sha256": "ee53ca20e748c374b406bfeb44618614f60d578e7b645093ad322bc6c0a95fc1"
+    },
+    {
+      "path": "tools/replay_historical_rgbd.py",
+      "sha256": "f08a22bf429a3e8d42d031ba8fba8f25427149992e78c516ccc2f4a42f1c5c13",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/replay_historical_rgbd.py",
+      "delivered_sha256": "a08289f1d6cb918035f17648c0a1be471f097adc9d5de3be2deb01e9f1631ad9"
+    },
+    {
+      "path": "tools/replay_point3d_rgbd.py",
+      "sha256": "c06308f567d1a63de041fc18e7cace72556ac4eaabd15fdfa02b80b9dc72ceec",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/replay_point3d_rgbd.py",
+      "delivered_sha256": "a13160db15cfd81bf4b3dcd49f21975aa1e86b0f716342e18becd6c41135ac02"
+    },
+    {
+      "path": "tools/scene_features.py",
+      "sha256": "55b6cf96b6dd95cd5aa56224566547aabf9280d4c507e619babca62a85ef953f",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/scene_features.py"
+    },
+    {
+      "path": "tools/train_batch.py",
+      "sha256": "690b5cc8d3a083196b3934ba05e6f7accf45a1076cf564706420aad2d788e3ff",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/train_batch.py"
+    },
+    {
+      "path": "tools/train_group.py",
+      "sha256": "0eb90a3763a45c452a60aff00b02580fd530974336b9fe47e6c397da4cb559a7",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/train_group.py"
+    },
+    {
+      "path": "tools/train_incremental.py",
+      "sha256": "7e44143057fe69b771d5b6c0fc2f0cdf25daa868f30462acca8a9a5486ad8e4f",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/train_incremental.py"
+    },
+    {
+      "path": "tools/train_scene.py",
+      "sha256": "81abc9c799ec090d65b5ea80ba30bd7612c1f40b692cc63ab6231a78a073b0d1",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/train_scene.py"
+    },
+    {
+      "path": "tools/train_scene_batch.py",
+      "sha256": "9890c4cfd1d0432e148624ec1980c1d6a3136d052cf90254ff436e8d49d5aeac",
+      "source_path": "src/learning/fast_arm_stem_learning/tools/train_scene_batch.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/__init__.py",
+      "sha256": "fdef4eab1116f7f862743486e69c7118d263ca99fde2ce6d3ab67da38bbffae8",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/__init__.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/learning_sample.py",
+      "sha256": "36837c448bcc3edcf9c18348b662a439414be4b392584d5fad23a3b3cb8af2c3",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/learning_sample.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/camera_facing_cylinder.py",
+      "sha256": "4236f2433fea96ffdc4bde4c7db3bee5eaaf04450f26d537400e2ac3d9a5767d",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/camera_facing_cylinder.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/cylinder_ransac.py",
+      "sha256": "e6a8eac01abf9550cfb2f3839d23e0e73b1d611d441efd662830a0bfc4e38e34",
+      "delivered_sha256": "7e736d0a8781ff0b419cb1cc79308fbd705e97a7aa6ead38734d864c64bb5190",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/cylinder_ransac.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/group_association.py",
+      "sha256": "6aace2532a850c50e0138c36e898d2480309a9061985028e688ca486177e6684",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/group_association.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/inference_transport.py",
+      "sha256": "1f0ac8aecd12face4db5d92724e3624d28d4894c552bcef428cb5275a6ff4e55",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/inference_transport.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/instance_components_native.py",
+      "sha256": "8672555a79e4aa7b649aa31bca0e7be9671a18d618129f59304e8445790aba58",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/instance_components_native.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/instance_masks.py",
+      "sha256": "1e4cd5cdb6c5071c8eb15eedd51b929b05c884d613aab257ce22ee757a5acc2c",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/instance_masks.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/leaf_separation.py",
+      "sha256": "6f6baf97d5fb9bd22c1fd8a478b3ffdcaea17035f21386e51157ebfe4134d41e",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/leaf_separation.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/mask_components.py",
+      "sha256": "733d4c104e002e3f3f2d3b376f3e90f9268ede8e15b402fe5d652a195c110eef",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/mask_components.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/sparse_depth_native.py",
+      "sha256": "758fd5fc3890e3ddf08565bf3d53f634512984a7d789fc67e72791d21988b7ab",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/sparse_depth_native.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/sparse_stem.py",
+      "sha256": "2766d2507aea2ed1bedf862b9da4c881615dd945034aec86d52a5090d9737fa3",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/sparse_stem.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/stem_picking.py",
+      "sha256": "0af0a3aef877acbed2303f404df3490e8be421d9931037256595b47473c03818",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/stem_picking.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/target_selection.py",
+      "sha256": "c4a9b6717ae1892666d06a12cb1f31c10149fcaf1d885b19d5144c658d32afe5",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/target_selection.py"
+    },
+    {
+      "path": "fast_arm_fruit_perception/target_stages.py",
+      "sha256": "f84841368d0bb78d1e712ff7dd70c4ac0d027119760bf491d36abfd7551a4217",
+      "source_path": "src/perception/fast_arm_fruit_perception/fast_arm_fruit_perception/target_stages.py"
+    },
+    {
+      "path": "fast_arm_picking/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_path": "src/picking/fast_arm_picking/fast_arm_picking/__init__.py"
+    },
+    {
+      "path": "fast_arm_picking/geometry.py",
+      "sha256": "75d9257b039cd4f6a3a39e920eb0266c3a9b2cdbf341a792d421b4a069d28cf7",
+      "source_path": "src/picking/fast_arm_picking/fast_arm_picking/geometry.py"
+    },
+    {
+      "path": "fast_arm_picking/stem_identity.py",
+      "sha256": "be5f840d0deaa159414fcd6d710582eb7881b7a998ba1c2e4814f8cb2954f717",
+      "source_path": "src/picking/fast_arm_picking/fast_arm_picking/stem_identity.py"
+    },
+    {
+      "path": "tests/mock_isolation.py",
+      "sha256": "6d55bac04c2956afd88b4abe7af5fd30e9b6067fab80250d9c60f4e5add1d4d3",
+      "source_path": "tests/mock_isolation.py"
+    },
+    {
+      "path": "results/validation/stem_learning_retrain_20261118/report.json",
+      "sha256": "951deddece13ff505a84c950174fc6ff65e11f7ede410a7a400ecc0784e6fc3f",
+      "source_path": "results/validation/stem_learning_retrain_20261118/report.json"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/audit_release.json",
+      "sha256": "5d2c7d0dc6bfd325f4537ce8df48e71d54d081d0f838134d85a506cda0243ed4",
+      "source_path": "results/validation/stem_scene_20261218/audit_release.json"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/extension_shared/report.json",
+      "sha256": "7b62aa3ca3ef8dc559bf58010741852d73eb019177f610239d577a0d84f57cb6",
+      "source_path": "results/validation/stem_scene_20261218/extension_shared/report.json"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/extension_runtime.json",
+      "sha256": "3142cef7b58e9357bbf0b90b803f82c699770cf75c28ff044c0c78cb1ddadb31",
+      "source_path": "results/validation/stem_scene_20261218/extension_runtime.json"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/extension_by_exposure.json",
+      "sha256": "2765c98fac80fc6ccc384bdd499e12567b88735c80e6471272e922889bc10da7",
+      "source_path": "results/validation/stem_scene_20261218/extension_by_exposure.json"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/neighbour_runtime.json",
+      "sha256": "94da2f228c2a300ec88f09c8c8d806c80d59c466e3b0da7a3835ec067a19014a",
+      "delivered_sha256": "50d7a82244161ae2049fab06a78d8abff30dec19a0362c37499ef421d96bb970",
+      "source_path": "results/validation/stem_scene_20261218/neighbour_runtime.json"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/neighbour_recheck.json",
+      "sha256": "14cdec0570dc02ca66d1295191b77be858a769f479422f2ea522f9b597ac0b6c",
+      "delivered_sha256": "91c4872c16a142c2fe00e57c126bab97f9f157b406d2046e0fe74b3b77de22d2",
+      "source_path": "results/validation/stem_scene_20261218/neighbour_recheck.json"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/near_misses.json",
+      "sha256": "e2654f191a032cfc5c57f227fa2c92e3882e59770468aa65bd97379f5a3239bc",
+      "source_path": "results/validation/stem_scene_20261218/near_misses.json"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/extension_examples.png",
+      "sha256": "d364d78daf84e8048c36486a461f6452b92b20bdf209b610a32b361980b03149",
+      "source_path": "results/validation/stem_scene_20261218/extension_examples.png"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/deployment.json",
+      "sha256": "5bf8096ef151441b41c091b1970d627cbecb5128ec7ed93d0f3adb401f25fd5b",
+      "delivered_sha256": "b9cf2ec9e0cb63c2a5d2703e41b7396bd16c0706084d17e88c3e3d4294691d68",
+      "source_path": "results/validation/stem_scene_20261218/deployment.json"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/fruit/report.json",
+      "sha256": "41f88038bb9659e7c155b384502d53e6b1489755a7c29ccc6a57745faa93cee6",
+      "source_path": "results/validation/stem_scene_20261218/fruit/report.json"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/group/report.json",
+      "sha256": "f8e1e3eac0414e0c69ec34a51af80d5c2d140bca4d412a9c5c9c234f0b48a0bc",
+      "source_path": "results/validation/stem_scene_20261218/group/report.json"
+    },
+    {
+      "path": "results/validation/stem_scene_20261218/installed_runtime.json",
+      "sha256": "a10af9ffd766209e348564947215e13275b2da57b6d94926ac1a660f22e53f35",
+      "source_path": "results/validation/stem_scene_20261218/installed_runtime.json"
+    }
+  ]
+}
